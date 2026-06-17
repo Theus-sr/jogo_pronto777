@@ -100,5 +100,24 @@ A mochila do jogador possui um sistema de ordenação que organiza os itens de a
 
 Os itens são classificados do maior para o menor valor, permitindo identificar rapidamente os recursos mais importantes.
 
+## Algoritmo BFS (Breadth-First Search)
+
+O algoritmo BFS (Busca em Largura) é utilizado para explorar caminhos dentro da masmorra de forma organizada.
+
+### Funcionamento
+
+O BFS percorre os vértices de um grafo nível por nível, visitando primeiro os nós mais próximos antes de avançar para regiões mais distantes.
+
+### Aplicação no Jogo
+
+* Exploração de salas da masmorra.
+* Busca de caminhos entre posições do mapa.
+* Navegação eficiente em ambientes conectados.
+
+### Vantagens
+
+* Encontra o menor caminho em grafos não ponderados.
+* Possui implementação simples.
+* Garante uma exploração sistemática do mapa.
 
 
