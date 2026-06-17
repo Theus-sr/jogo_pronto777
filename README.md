@@ -92,4 +92,13 @@ Cada ação importante do jogador envolve conceitos clássicos da computação:
 
 Dessa forma, o projeto une entretenimento e aprendizado, demonstrando aplicações práticas de algoritmos através de uma experiência interativa de exploração.
 
+## Ordenação da Mochila por Valor
+
+A mochila do jogador possui um sistema de ordenação que organiza os itens de acordo com seu valor.
+
+### Funcionamento
+
+Os itens são classificados do maior para o menor valor, permitindo identificar rapidamente os recursos mais importantes.
+
+
 
