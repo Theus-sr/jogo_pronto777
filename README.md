@@ -120,4 +120,24 @@ O BFS percorre os vértices de um grafo nível por nível, visitando primeiro os
 * Possui implementação simples.
 * Garante uma exploração sistemática do mapa.
 
+## Algoritmo HeapSort
+
+O HeapSort é um algoritmo de ordenação baseado na estrutura de dados Heap.
+
+### Funcionamento
+
+O algoritmo organiza os elementos em uma árvore binária especial chamada Heap e realiza sucessivas remoções do maior elemento para produzir uma sequência ordenada.
+
+### Aplicação no Projeto
+
+* Organização de itens por prioridade.
+* Ordenação eficiente de dados do inventário.
+* Processamento de listas de recursos coletados.
+
+### Vantagens
+
+* Complexidade O(n log n).
+* Não requer memória adicional significativa.
+* Desempenho consistente para grandes conjuntos de dados.
+
 
